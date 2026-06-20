@@ -1,0 +1,17 @@
+# APIキーが含まれる設定ファイル（コミットしない）
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 生成ファイル
+*.xlsx
+sample_pdfs/
+
+# OS
+.DS_Store
+Thumbs.db
